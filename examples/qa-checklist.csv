@@ -1,0 +1,13 @@
+QA ID,Page ID,Campaign ID,Client Name,Page Name,Category,Check Item,Expected Result,Status,Owner,Evidence URL,Notes
+QA-LP-001-01,LP-001,CAM-001,Example Plumbing Co,Emergency Plumber Perth,Tracking,UTM parameters preserved,Final URLs include source medium campaign term and content without dropping existing query parameters.,To check,Agency QA,,
+QA-LP-001-02,LP-001,CAM-001,Example Plumbing Co,Emergency Plumber Perth,Tracking,Lead form attribution capture,Lead form or handoff captures landing page URL and UTM fields where the stack supports it.,To check,Agency QA,,
+QA-LP-001-03,LP-001,CAM-001,Example Plumbing Co,Emergency Plumber Perth,Conversion,Primary CTA visible on mobile,Primary CTA is visible above the fold on a common mobile viewport and remains tappable.,To check,Agency QA,,
+QA-LP-001-04,LP-001,CAM-001,Example Plumbing Co,Emergency Plumber Perth,Page Content,Message match,Landing page H1 offer and service context match the campaign theme.,To check,Agency QA,,
+QA-LP-001-05,LP-001,CAM-001,Example Plumbing Co,Emergency Plumber Perth,Local Trust,Local proof present,Page includes relevant service area trust cues such as reviews licences suburbs or recent work.,To check,Agency QA,,
+QA-LP-001-06,LP-001,CAM-001,Example Plumbing Co,Emergency Plumber Perth,Technical QA,No obvious launch blockers,Page has a valid title meta description canonical status and no visible test copy.,To check,Agency QA,,
+QA-LP-002-01,LP-002,CAM-002,Example Plumbing Co,Blocked Drain Perth,Tracking,UTM parameters preserved,Final URLs include source medium campaign term and content without dropping existing query parameters.,To check,Agency QA,,
+QA-LP-002-02,LP-002,CAM-002,Example Plumbing Co,Blocked Drain Perth,Tracking,Lead form attribution capture,Lead form or handoff captures landing page URL and UTM fields where the stack supports it.,To check,Agency QA,,
+QA-LP-002-03,LP-002,CAM-002,Example Plumbing Co,Blocked Drain Perth,Conversion,Primary CTA visible on mobile,Primary CTA is visible above the fold on a common mobile viewport and remains tappable.,To check,Agency QA,,
+QA-LP-002-04,LP-002,CAM-002,Example Plumbing Co,Blocked Drain Perth,Page Content,Message match,Landing page H1 offer and service context match the campaign theme.,To check,Agency QA,,
+QA-LP-002-05,LP-002,CAM-002,Example Plumbing Co,Blocked Drain Perth,Local Trust,Local proof present,Page includes relevant service area trust cues such as reviews licences suburbs or recent work.,To check,Agency QA,,
+QA-LP-002-06,LP-002,CAM-002,Example Plumbing Co,Blocked Drain Perth,Technical QA,No obvious launch blockers,Page has a valid title meta description canonical status and no visible test copy.,To check,Agency QA,,

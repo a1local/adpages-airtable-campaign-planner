@@ -1,0 +1,58 @@
+{
+  "name": "AdPages Campaign Planner",
+  "slug": "adpages-campaign-planner",
+  "version": "0.1.0",
+  "templateType": "airtable-base-template",
+  "positioning": "Campaign URL planner and local landing-page QA tracker for agencies.",
+  "localOnly": true,
+  "requiresAirtableApi": false,
+  "requiresSecrets": false,
+  "importOrder": [
+    "clients.csv",
+    "campaigns.csv",
+    "landing-pages.csv",
+    "url-planner.csv",
+    "qa-checklist.csv"
+  ],
+  "tables": [
+    {
+      "name": "Clients",
+      "primaryField": "Client ID",
+      "purpose": "Agency client defaults and ownership context."
+    },
+    {
+      "name": "Campaigns",
+      "primaryField": "Campaign ID",
+      "purpose": "Paid campaign metadata and default UTM settings."
+    },
+    {
+      "name": "Landing Pages",
+      "primaryField": "Page ID",
+      "purpose": "Local-service landing pages that need tracking and QA before launch."
+    },
+    {
+      "name": "URL Planner",
+      "primaryField": "URL ID",
+      "purpose": "Import-ready final URLs by campaign, page, ad group, term, and creative variant."
+    },
+    {
+      "name": "QA Checklist",
+      "primaryField": "QA ID",
+      "purpose": "Launch-readiness checks, owner assignments, and evidence links."
+    }
+  ],
+  "suggestedViews": [
+    "Campaigns - Active",
+    "Landing Pages - Needs QA",
+    "URL Planner - Ready to Upload",
+    "QA Checklist - Blockers",
+    "QA Checklist - Evidence Needed"
+  ],
+  "nonGoals": [
+    "No Airtable REST API calls.",
+    "No hosted backend.",
+    "No token storage.",
+    "No remote landing-page crawling.",
+    "No paid ad platform account mutation."
+  ]
+}

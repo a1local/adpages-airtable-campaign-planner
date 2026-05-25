@@ -1,0 +1,37 @@
+{
+  "name": "adpages-airtable-campaign-planner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-only Airtable template scaffold for campaign URL planning and landing-page QA tracking.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "airtable",
+    "campaign-planner",
+    "utm-builder",
+    "landing-page-qa",
+    "local-marketing",
+    "adpages"
+  ],
+  "bin": {
+    "adpages-airtable-campaign-planner": "bin/adpages-airtable-campaign-planner.mjs"
+  },
+  "files": [
+    "README.md",
+    "PRIVACY.md",
+    "bin/*.mjs",
+    "config/*.json",
+    "examples/*.csv",
+    "examples/*.json",
+    "scripts/*.mjs",
+    "src/*.mjs"
+  ],
+  "scripts": {
+    "check": "node --check src/campaign-planner.mjs && node --check bin/adpages-airtable-campaign-planner.mjs && node --check scripts/check.mjs && node --check scripts/smoke.mjs && node scripts/check.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "generate:sample": "node bin/adpages-airtable-campaign-planner.mjs --input examples/sample-campaign-plan.json --out-dir .tmp/airtable-campaign-planner"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

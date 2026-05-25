@@ -1,0 +1,110 @@
+{
+  "workspaceName": "AdPages Agency Campaign Planner",
+  "defaults": {
+    "utmSource": "google",
+    "utmMedium": "cpc"
+  },
+  "clients": [
+    {
+      "id": "CL-001",
+      "name": "Example Plumbing Co",
+      "market": "Perth",
+      "primaryContact": "Sarah Nguyen",
+      "website": "https://example.com",
+      "defaultSource": "google",
+      "defaultMedium": "cpc",
+      "notes": "Demo client for local-service launch planning."
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "CAM-001",
+      "clientId": "CL-001",
+      "name": "Emergency Plumber Perth",
+      "channel": "Google Ads",
+      "source": "google",
+      "medium": "cpc",
+      "utmCampaign": "example-plumbing-co-emergency-plumber-perth",
+      "startDate": "2026-06-01",
+      "endDate": "2026-07-31",
+      "owner": "Agency PPC",
+      "status": "Draft",
+      "notes": "Launch after phone tracking and form hidden fields are confirmed."
+    },
+    {
+      "id": "CAM-002",
+      "clientId": "CL-001",
+      "name": "Blocked Drain Retargeting",
+      "channel": "Meta Ads",
+      "source": "facebook",
+      "medium": "paid-social",
+      "utmCampaign": "example-plumbing-co-blocked-drain-retargeting",
+      "startDate": "2026-06-10",
+      "endDate": "2026-08-15",
+      "owner": "Agency Paid Social",
+      "status": "Draft",
+      "notes": "Use after first Google Ads traffic pool is warm."
+    }
+  ],
+  "landingPages": [
+    {
+      "id": "LP-001",
+      "clientId": "CL-001",
+      "name": "Emergency Plumber Perth",
+      "baseUrl": "https://example.com/emergency-plumber-perth",
+      "service": "Emergency plumbing",
+      "location": "Perth",
+      "pageType": "Paid search landing page",
+      "primaryCta": "Call now",
+      "qaPriority": "High",
+      "notes": "Needs phone tap test on mobile before launch."
+    },
+    {
+      "id": "LP-002",
+      "clientId": "CL-001",
+      "name": "Blocked Drain Perth",
+      "baseUrl": "https://example.com/blocked-drain-perth",
+      "service": "Blocked drains",
+      "location": "Perth",
+      "pageType": "Paid social landing page",
+      "primaryCta": "Request quote",
+      "qaPriority": "Medium",
+      "notes": "Confirm form confirmation copy and thank-you tracking."
+    }
+  ],
+  "urlPlans": [
+    {
+      "id": "URL-001",
+      "campaignId": "CAM-001",
+      "landingPageId": "LP-001",
+      "adGroup": "Emergency plumber",
+      "keywordTheme": "after hours plumber",
+      "term": "emergency plumber perth",
+      "contentVariant": "search-ad-rsa-1",
+      "status": "Ready for QA",
+      "notes": "Primary emergency campaign URL."
+    },
+    {
+      "id": "URL-002",
+      "campaignId": "CAM-001",
+      "landingPageId": "LP-001",
+      "adGroup": "24 hour plumber",
+      "keywordTheme": "24 hour plumber",
+      "term": "24 hour plumber perth",
+      "contentVariant": "search-ad-rsa-2",
+      "status": "Ready for QA",
+      "notes": "Variant for after-hours intent."
+    },
+    {
+      "id": "URL-003",
+      "campaignId": "CAM-002",
+      "landingPageId": "LP-002",
+      "adGroup": "Blocked drain retargeting",
+      "keywordTheme": "blocked drain reminder",
+      "term": "blocked drain perth",
+      "contentVariant": "meta-carousel-1",
+      "status": "Draft",
+      "notes": "Retargeting creative variant."
+    }
+  ]
+}

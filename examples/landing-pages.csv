@@ -1,0 +1,3 @@
+Page ID,Client ID,Client Name,Page Name,Base URL,Service,Location,Page Type,Primary CTA,QA Priority,Notes
+LP-001,CL-001,Example Plumbing Co,Emergency Plumber Perth,https://example.com/emergency-plumber-perth,Emergency plumbing,Perth,Paid search landing page,Call now,High,Needs phone tap test on mobile before launch.
+LP-002,CL-001,Example Plumbing Co,Blocked Drain Perth,https://example.com/blocked-drain-perth,Blocked drains,Perth,Paid social landing page,Request quote,Medium,Confirm form confirmation copy and thank-you tracking.

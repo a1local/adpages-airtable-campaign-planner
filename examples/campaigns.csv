@@ -1,0 +1,3 @@
+Campaign ID,Client ID,Client Name,Campaign Name,Channel,Default Source,Default Medium,UTM Campaign,Start Date,End Date,Owner,Status,Notes
+CAM-001,CL-001,Example Plumbing Co,Emergency Plumber Perth,Google Ads,google,cpc,example-plumbing-co-emergency-plumber-perth,2026-06-01,2026-07-31,Agency PPC,Draft,Launch after phone tracking and form hidden fields are confirmed.
+CAM-002,CL-001,Example Plumbing Co,Blocked Drain Retargeting,Meta Ads,facebook,paid-social,example-plumbing-co-blocked-drain-retargeting,2026-06-10,2026-08-15,Agency Paid Social,Draft,Use after first Google Ads traffic pool is warm.

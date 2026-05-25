@@ -1,0 +1,327 @@
+{
+  "name": "AdPages Campaign Planner",
+  "version": "0.1.0",
+  "importOrder": [
+    "clients.csv",
+    "campaigns.csv",
+    "landing-pages.csv",
+    "url-planner.csv",
+    "qa-checklist.csv"
+  ],
+  "tables": [
+    {
+      "name": "Clients",
+      "primaryField": "Client ID",
+      "description": "Agency client defaults and ownership context.",
+      "fields": [
+        {
+          "name": "Client ID",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Client Name",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Market",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Primary Contact",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Website",
+          "type": "url"
+        },
+        {
+          "name": "Default Source",
+          "type": "singleSelect"
+        },
+        {
+          "name": "Default Medium",
+          "type": "singleSelect"
+        },
+        {
+          "name": "Notes",
+          "type": "longText"
+        }
+      ]
+    },
+    {
+      "name": "Campaigns",
+      "primaryField": "Campaign ID",
+      "description": "Paid campaign metadata and default UTM settings.",
+      "fields": [
+        {
+          "name": "Campaign ID",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Client ID",
+          "type": "singleLineText",
+          "suggestedLinkedTable": "Clients"
+        },
+        {
+          "name": "Client Name",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Campaign Name",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Channel",
+          "type": "singleSelect"
+        },
+        {
+          "name": "Default Source",
+          "type": "singleSelect"
+        },
+        {
+          "name": "Default Medium",
+          "type": "singleSelect"
+        },
+        {
+          "name": "UTM Campaign",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Start Date",
+          "type": "date"
+        },
+        {
+          "name": "End Date",
+          "type": "date"
+        },
+        {
+          "name": "Owner",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Status",
+          "type": "singleSelect",
+          "options": [
+            "Draft",
+            "Ready for QA",
+            "Live",
+            "Paused",
+            "Archived"
+          ]
+        },
+        {
+          "name": "Notes",
+          "type": "longText"
+        }
+      ]
+    },
+    {
+      "name": "Landing Pages",
+      "primaryField": "Page ID",
+      "description": "Local-service landing pages that need tracking and QA before launch.",
+      "fields": [
+        {
+          "name": "Page ID",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Client ID",
+          "type": "singleLineText",
+          "suggestedLinkedTable": "Clients"
+        },
+        {
+          "name": "Client Name",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Page Name",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Base URL",
+          "type": "url"
+        },
+        {
+          "name": "Service",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Location",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Page Type",
+          "type": "singleSelect"
+        },
+        {
+          "name": "Primary CTA",
+          "type": "singleLineText"
+        },
+        {
+          "name": "QA Priority",
+          "type": "singleSelect",
+          "options": [
+            "High",
+            "Medium",
+            "Low"
+          ]
+        },
+        {
+          "name": "Notes",
+          "type": "longText"
+        }
+      ]
+    },
+    {
+      "name": "URL Planner",
+      "primaryField": "URL ID",
+      "description": "Import-ready final URLs by campaign, page, ad group, term, and creative variant.",
+      "fields": [
+        {
+          "name": "URL ID",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Campaign ID",
+          "type": "singleLineText",
+          "suggestedLinkedTable": "Campaigns"
+        },
+        {
+          "name": "Page ID",
+          "type": "singleLineText",
+          "suggestedLinkedTable": "Landing Pages"
+        },
+        {
+          "name": "Client Name",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Campaign Name",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Page Name",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Ad Group",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Keyword Theme",
+          "type": "singleLineText"
+        },
+        {
+          "name": "UTM Source",
+          "type": "singleSelect"
+        },
+        {
+          "name": "UTM Medium",
+          "type": "singleSelect"
+        },
+        {
+          "name": "UTM Campaign",
+          "type": "singleLineText"
+        },
+        {
+          "name": "UTM Term",
+          "type": "singleLineText"
+        },
+        {
+          "name": "UTM Content",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Final URL",
+          "type": "url"
+        },
+        {
+          "name": "Status",
+          "type": "singleSelect",
+          "options": [
+            "Draft",
+            "Ready for QA",
+            "Ready to Upload",
+            "Live",
+            "Paused"
+          ]
+        },
+        {
+          "name": "Notes",
+          "type": "longText"
+        }
+      ]
+    },
+    {
+      "name": "QA Checklist",
+      "primaryField": "QA ID",
+      "description": "Launch-readiness checks, owner assignments, and evidence links.",
+      "fields": [
+        {
+          "name": "QA ID",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Page ID",
+          "type": "singleLineText",
+          "suggestedLinkedTable": "Landing Pages"
+        },
+        {
+          "name": "Campaign ID",
+          "type": "singleLineText",
+          "suggestedLinkedTable": "Campaigns"
+        },
+        {
+          "name": "Client Name",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Page Name",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Category",
+          "type": "singleSelect",
+          "options": [
+            "Tracking",
+            "Conversion",
+            "Page Content",
+            "Local Trust",
+            "Technical QA"
+          ]
+        },
+        {
+          "name": "Check Item",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Expected Result",
+          "type": "longText"
+        },
+        {
+          "name": "Status",
+          "type": "singleSelect",
+          "options": [
+            "To check",
+            "Pass",
+            "Needs fix",
+            "Blocked",
+            "Not applicable"
+          ]
+        },
+        {
+          "name": "Owner",
+          "type": "singleLineText"
+        },
+        {
+          "name": "Evidence URL",
+          "type": "url"
+        },
+        {
+          "name": "Notes",
+          "type": "longText"
+        }
+      ]
+    }
+  ]
+}
